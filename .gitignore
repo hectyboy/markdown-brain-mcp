@@ -1,0 +1,3 @@
+.venv/
+brain.db
+__pycache__/
