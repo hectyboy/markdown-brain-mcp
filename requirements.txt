@@ -1,1 +1,3 @@
-mcp>=2.0
+mcp
+sqlite-vec
+fastembed
