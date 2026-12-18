@@ -69,13 +69,13 @@ def reindex_notes() -> str:
 
 
 @mcp.tool()
-def list_skills() -> str:
+def list_vault_skills() -> str:
     """List available SKILL.md playbooks in skills/ (names and descriptions only)."""
     return json.dumps(_list_skills(), indent=2)
 
 
 @mcp.tool()
-def load_skill(name: str) -> str:
+def load_vault_skill(name: str) -> str:
     """Load the full SKILL.md instructions for a named skill from skills/."""
     return _load_skill(name=name)
 
